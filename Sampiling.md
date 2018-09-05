@@ -1,0 +1,1 @@
+https://cglearn.codelight.eu/pub/computer-graphics/textures-and-sampling
